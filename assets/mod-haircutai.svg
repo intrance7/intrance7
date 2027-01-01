@@ -1,89 +1,85 @@
 <svg width="590" height="316" viewBox="0 0 590 316" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="mBg_MOD-02" x1="0" y1="0" x2="590" y2="316" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B12"/>
-      <stop offset="60%" stop-color="#0B111D"/>
-      <stop offset="100%" stop-color="#06090F"/>
+      <stop offset="0%" stop-color="#060507"/>
+      <stop offset="60%" stop-color="#0C070A"/>
+      <stop offset="100%" stop-color="#050406"/>
     </linearGradient>
     <radialGradient id="mGlow_MOD-02" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 148) scale(165 145)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF1E38" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FF1E38" stop-opacity="0"/>
     </radialGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", "JetBrains Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
       @keyframes pulseLed {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
-      }
-      @keyframes sweepSpin {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
+        50% { opacity: 0.3; }
       }
       @keyframes dashFlow {
         to { stroke-dashoffset: -48; }
       }
       @keyframes scanVert {
-        0%, 100% { transform: translateY(0px); opacity: 0.75; }
-        50% { transform: translateY(78px); opacity: 0.95; }
+        0%, 100% { transform: translateY(0px); opacity: 0.72; }
+        50% { transform: translateY(74px); opacity: 0.96; }
       }
       @keyframes floatSlow {
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-4px); }
       }
-      .led { animation: pulseLed 2.4s ease-in-out infinite; }
-      .bus-flow { stroke-dasharray: 5 7; animation: dashFlow 2.6s linear infinite; }
-      .scan-bar { animation: scanVert 4.8s ease-in-out infinite; }
+      .led { animation: pulseLed 2.2s ease-in-out infinite; }
+      .bus-flow { stroke-dasharray: 5 7; animation: dashFlow 2.5s linear infinite; }
+      .scan-bar { animation: scanVert 4.6s ease-in-out infinite; }
       .float-3d { animation: floatSlow 5.2s ease-in-out infinite; }
 </style>
   </defs>
 
-  <path d="M 17.5 1.5 L 572.5 1.5 L 588.5 17.5 L 588.5 298.5 L 572.5 314.5 L 17.5 314.5 L 1.5 298.5 L 1.5 17.5 Z" fill="url(#mBg_MOD-02)" stroke="#1E293B" stroke-width="1.4"/>
+  <path d="M 17.5 1.5 L 572.5 1.5 L 588.5 17.5 L 588.5 298.5 L 572.5 314.5 L 17.5 314.5 L 1.5 298.5 L 1.5 17.5 Z" fill="url(#mBg_MOD-02)" stroke="#24191C" stroke-width="1.4"/>
   <path d="M 17.5 1.5 L 572.5 1.5 L 588.5 17.5 L 588.5 298.5 L 572.5 314.5 L 17.5 314.5 L 1.5 298.5 L 1.5 17.5 Z" fill="url(#mGlow_MOD-02)"/>
-  <path d="M 22 2 L 240 2" stroke="#38BDF8" stroke-width="2.4"/>
+  <path d="M 22 2 L 240 2" stroke="#FF4D6D" stroke-width="2.4"/>
 
   <!-- Top Telemetry Header -->
-  <text x="24" y="30" fill="#38BDF8" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">[MOD-02] // REAL-TIME 3D VISION</text>
-  <rect x="448" y="14" width="122" height="24" rx="6" fill="#38BDF8" fill-opacity="0.11" stroke="#38BDF8" stroke-opacity="0.38"/>
-  <text x="509" y="30" text-anchor="middle" fill="#38BDF8" font-size="10" font-weight="700" class="mono">60 FPS · 3D</text>
+  <text x="24" y="30" fill="#FF4D6D" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">[MOD-02] // REAL-TIME 3D VISION</text>
+  <rect x="448" y="14" width="122" height="24" rx="6" fill="#FF1E38" fill-opacity="0.12" stroke="#FF1E38" stroke-opacity="0.42"/>
+  <text x="509" y="30" text-anchor="middle" fill="#FF4D6D" font-size="10" font-weight="700" class="mono">60 FPS · 3D</text>
 
   <!-- Title & Concise Non-Slop Technical Description -->
-  <text x="24" y="76" fill="#F8FAFC" font-size="26" font-weight="800" letter-spacing="-0.6" class="sans">haircutai-studio</text>
-  <text x="24" y="103" fill="#94A3B8" font-size="12.2" class="sans">Zero-lag HD live haircut engine with 360° volumetric hair</text>
-  <text x="24" y="122" fill="#94A3B8" font-size="12.2" class="sans">cards, Marschner/Kajiya-Kay shaders, and 3D head-pose lock.</text>
+  <text x="24" y="76" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.6" class="sans">haircutai-studio</text>
+  <text x="24" y="103" fill="#A1A1AA" font-size="12.2" class="sans">Zero-lag HD live haircut engine with 360° volumetric hair</text>
+  <text x="24" y="122" fill="#A1A1AA" font-size="12.2" class="sans">cards, Marschner/Kajiya-Kay shaders, and 3D head-pose lock.</text>
 
   <!-- Precision Hardware Spec Rows -->
-  <rect x="24" y="152" width="334" height="23" rx="5" fill="#0A101B" stroke="#1E293B" stroke-opacity="0.85"/><text x="33" y="167" fill="#38BDF8" font-size="9.5" font-weight="700" class="mono">TRACKING</text><text x="112" y="167" fill="#CBD5E1" font-size="9.8" class="mono">MediaPipe 478-pt 3D mesh + One-Euro filter</text><rect x="24" y="180" width="334" height="23" rx="5" fill="#0A101B" stroke="#1E293B" stroke-opacity="0.85"/><text x="33" y="195" fill="#38BDF8" font-size="9.5" font-weight="700" class="mono">SHADING</text><text x="112" y="195" fill="#CBD5E1" font-size="9.8" class="mono">Three.js hair cards + RTX BiSeNet 19-class</text><rect x="24" y="208" width="334" height="23" rx="5" fill="#0A101B" stroke="#1E293B" stroke-opacity="0.85"/><text x="33" y="223" fill="#38BDF8" font-size="9.5" font-weight="700" class="mono">STREAM</text><text x="112" y="223" fill="#CBD5E1" font-size="9.8" class="mono">Decoupled &lt;16ms loop + FastAPI /ws/live</text>
+  <rect x="24" y="152" width="334" height="23" rx="5" fill="#0A080A" stroke="#24191C" stroke-opacity="0.95"/><text x="33" y="167" fill="#FF4D6D" font-size="9.5" font-weight="700" class="mono">TRACKING</text><text x="112" y="167" fill="#D4D4D8" font-size="9.8" class="mono">MediaPipe 478-pt 3D mesh + One-Euro filter</text><rect x="24" y="180" width="334" height="23" rx="5" fill="#0A080A" stroke="#24191C" stroke-opacity="0.95"/><text x="33" y="195" fill="#FF4D6D" font-size="9.5" font-weight="700" class="mono">SHADING</text><text x="112" y="195" fill="#D4D4D8" font-size="9.8" class="mono">Three.js hair cards + RTX BiSeNet 19-class</text><rect x="24" y="208" width="334" height="23" rx="5" fill="#0A080A" stroke="#24191C" stroke-opacity="0.95"/><text x="33" y="223" fill="#FF4D6D" font-size="9.5" font-weight="700" class="mono">STREAM</text><text x="112" y="223" fill="#D4D4D8" font-size="9.8" class="mono">Decoupled &lt;16ms loop + FastAPI /ws/live</text>
 
   <!-- Right 3D Isometric Spatial Viewport -->
-  <path d="M 380.0 52.0 L 560.0 52.0 L 572.0 64.0 L 572.0 238.0 L 560.0 250.0 L 380.0 250.0 L 368.0 238.0 L 368.0 64.0 Z" fill="#05080E" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.1"/>
-  <text x="380" y="70" fill="#64748B" font-size="8.5" class="mono">478-PT POSE MESH</text>
-<polyline points="492.7,110.3 489.7,109.9 486.0,109.6 481.8,109.3 477.2,109.2 472.5,109.1 467.6,109.0 462.9,109.1 458.4,109.2 454.2,109.4 450.6,109.7 447.7,110.0 445.5,110.4 444.3,110.8 444.2,111.3 445.3,111.8 447.6,112.2 451.1,112.6 455.6,113.0 460.9,113.3 466.9,113.4 473.0,113.5 479.0,113.4 484.4,113.2 489.1,112.9 492.6,112.5 495.0,112.1 496.1,111.6 496.1,111.1 494.9,110.7 492.7,110.3" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="0.95"/>
-<polyline points="502.9,127.0 498.2,126.0 492.8,125.1 486.7,124.5 480.2,124.0 473.5,123.7 466.7,123.7 460.0,123.8 453.6,124.1 447.6,124.7 442.3,125.4 437.8,126.4 434.4,127.5 432.3,128.7 431.7,130.1 432.8,131.5 435.8,132.9 440.8,134.3 447.5,135.4 455.8,136.3 465.1,136.8 474.7,137.0 484.2,136.7 492.6,136.0 499.6,135.0 504.8,133.8 508.0,132.4 509.2,131.0 508.6,129.6 506.4,128.2 502.9,127.0" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="0.95"/>
-<polyline points="506.5,147.7 501.3,145.8 495.1,144.3 488.4,143.1 481.2,142.3 473.8,141.8 466.4,141.7 459.0,142.0 452.0,142.6 445.4,143.5 439.4,144.8 434.4,146.5 430.4,148.4 427.9,150.7 427.0,153.2 428.1,155.8 431.3,158.4 436.8,160.9 444.3,163.1 453.7,164.7 464.3,165.7 475.4,166.0 486.2,165.4 495.9,164.2 503.8,162.3 509.5,160.0 512.9,157.4 514.1,154.8 513.2,152.2 510.6,149.8 506.5,147.7" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="0.95"/>
-<polyline points="503.6,168.6 498.9,166.2 493.3,164.3 487.0,162.8 480.4,161.7 473.5,161.1 466.6,161.0 459.8,161.3 453.3,162.0 447.2,163.3 441.7,164.9 437.1,167.1 433.6,169.6 431.4,172.4 430.7,175.5 431.8,178.8 434.9,182.0 439.9,185.1 446.9,187.7 455.3,189.8 464.9,191.0 474.9,191.3 484.6,190.6 493.3,189.1 500.5,186.8 505.8,184.0 509.0,180.8 510.2,177.5 509.6,174.3 507.3,171.3 503.6,168.6" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="0.95"/>
-<polyline points="495.1,186.7 491.7,184.5 487.6,182.6 483.0,181.2 478.0,180.2 472.7,179.6 467.4,179.4 462.2,179.7 457.2,180.5 452.6,181.7 448.6,183.3 445.3,185.3 442.9,187.6 441.5,190.2 441.3,193.0 442.4,195.8 444.9,198.6 448.7,201.2 453.8,203.3 459.8,205.0 466.5,206.0 473.4,206.2 480.1,205.7 486.3,204.4 491.4,202.6 495.4,200.2 498.0,197.6 499.2,194.7 499.0,191.9 497.6,189.2 495.1,186.7" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="0.95"/>
-<polyline points="480.6,102.2 487.0,105.5 492.7,110.3 497.5,116.3 501.4,123.2 504.1,131.0 505.9,139.2 506.5,147.7 506.1,156.2 504.7,164.5 502.4,172.5 499.1,179.9 495.1,186.7 490.4,192.6 485.1,197.5 479.3,201.3" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="0.9"/>
-<polyline points="475.7,101.9 479.0,105.0 481.8,109.3 484.1,114.8 486.0,121.1 487.3,128.0 488.1,135.4 488.4,143.1 488.2,151.0 487.5,158.9 486.4,166.6 484.9,174.1 483.0,181.2 480.7,187.8 478.0,193.7 475.0,198.8" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="0.9"/>
-<polyline points="468.9,101.9 468.2,104.8 467.6,109.0 467.2,114.3 466.8,120.4 466.6,127.1 466.4,134.3 466.4,141.7 466.4,149.4 466.5,157.1 466.7,164.8 467.0,172.2 467.4,179.4 467.9,186.2 468.4,192.5 469.0,198.0" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="0.9"/>
-<polyline points="462.5,102.0 458.0,105.0 454.2,109.4 451.1,114.9 448.6,121.3 446.9,128.3 445.8,135.8 445.4,143.5 445.6,151.5 446.5,159.4 448.0,167.1 450.0,174.6 452.6,181.7 455.8,188.2 459.3,194.0 463.3,199.0" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="0.9"/>
-<polyline points="458.6,102.2 451.7,105.6 445.5,110.4 440.3,116.5 436.1,123.6 433.0,131.5 431.1,139.8 430.4,148.4 430.9,157.1 432.4,165.5 435.0,173.5 438.5,180.9 442.9,187.6 448.0,193.3 453.8,198.1 460.0,201.6" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="0.9"/>
-<polyline points="470.0,89.3 463.9,87.9 457.6,88.0 451.2,89.9 445.3,93.7 440.1,99.3 435.9,106.0 432.4,113.2 429.5,120.6 426.9,127.8 424.4,134.9 421.8,142.0 419.5,149.5 417.6,157.3 416.7,165.3" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<polyline points="470.0,89.3 465.4,87.8 460.5,87.9 455.5,89.8 450.8,93.8 446.6,99.6 443.0,106.8 440.1,114.6 437.6,122.6 435.4,130.5 433.2,138.3 431.0,146.2 428.9,154.6 427.2,163.3 426.4,172.3" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<polyline points="470.0,89.3 467.6,87.8 465.1,87.8 462.4,89.7 459.8,93.8 457.5,99.9 455.5,107.3 453.9,115.6 452.5,124.1 451.2,132.5 449.9,140.9 448.7,149.6 447.4,158.6 446.5,168.2 446.0,177.8" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<polyline points="470.0,89.3 470.2,87.8 470.4,87.8 470.7,89.7 470.9,93.8 471.1,100.0 471.3,107.6 471.4,116.0 471.6,124.7 471.7,133.4 471.8,142.0 471.9,151.0 472.0,160.3 472.1,170.2 472.2,180.2" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<polyline points="470.0,89.3 472.8,87.8 475.8,87.8 478.9,89.7 481.9,93.8 484.6,99.9 486.9,107.4 488.8,115.7 490.5,124.2 492.0,132.7 493.5,141.2 495.0,149.9 496.4,159.1 497.6,168.7 498.1,178.4" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<polyline points="470.0,89.3 474.9,87.8 480.1,87.8 485.5,89.8 490.6,93.8 495.1,99.7 499.0,106.9 502.1,114.8 504.8,122.8 507.2,130.8 509.6,138.7 512.0,146.8 514.3,155.3 516.1,164.2 517.0,173.2" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<polyline points="470.0,89.3 476.2,87.9 482.8,87.9 489.4,89.9 495.5,93.7 500.9,99.3 505.4,106.1 509.0,113.5 512.1,120.9 514.8,128.2 517.5,135.4 520.1,142.7 522.6,150.2 524.6,158.2 525.5,166.4" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<polyline points="470.0,89.3 476.7,87.9 483.5,88.1 490.2,90.0 496.3,93.7 501.6,99.0 505.9,105.3 509.3,112.1 512.2,118.9 514.7,125.5 517.1,132.0 519.6,138.4 521.8,145.1 523.6,152.2 524.4,159.5" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<polyline points="470.0,89.3 476.1,88.0 482.3,88.2 488.1,90.1 493.4,93.7 497.8,98.7 501.4,104.6 504.2,110.8 506.5,117.1 508.5,123.1 510.4,129.0 512.3,134.8 514.1,140.8 515.5,147.1 516.1,153.7" fill="none" stroke="#00F5A0" stroke-opacity="0.72" stroke-width="1.35"/>
-<line x1="470.0" y1="156.0" x2="523.7" y2="150.0" stroke="#FF7A3D" stroke-width="1.2"/>
-<line x1="470.0" y1="156.0" x2="470.0" y2="84.5" stroke="#00F5A0" stroke-width="1.2"/>
-<line x1="470.0" y1="156.0" x2="505.2" y2="180.0" stroke="#38BDF8" stroke-width="1.2"/>
-<text x="380" y="238" fill="#38BDF8" font-size="8.5" font-weight="700" class="mono">ONE-EURO · 60 FPS</text>
+  <path d="M 380.0 52.0 L 560.0 52.0 L 572.0 64.0 L 572.0 238.0 L 560.0 250.0 L 380.0 250.0 L 368.0 238.0 L 368.0 64.0 Z" fill="#040406" fill-opacity="0.92" stroke="#24191C" stroke-width="1.1"/>
+  <text x="380" y="70" fill="#71717A" font-size="8.5" class="mono">478-PT POSE MESH</text>
+<polyline points="492.7,110.3 489.7,109.9 486.0,109.6 481.8,109.3 477.2,109.2 472.5,109.1 467.6,109.0 462.9,109.1 458.4,109.2 454.2,109.4 450.6,109.7 447.7,110.0 445.5,110.4 444.3,110.8 444.2,111.3 445.3,111.8 447.6,112.2 451.1,112.6 455.6,113.0 460.9,113.3 466.9,113.4 473.0,113.5 479.0,113.4 484.4,113.2 489.1,112.9 492.6,112.5 495.0,112.1 496.1,111.6 496.1,111.1 494.9,110.7 492.7,110.3" fill="none" stroke="#A1A1AA" stroke-opacity="0.26" stroke-width="0.95"/>
+<polyline points="502.9,127.0 498.2,126.0 492.8,125.1 486.7,124.5 480.2,124.0 473.5,123.7 466.7,123.7 460.0,123.8 453.6,124.1 447.6,124.7 442.3,125.4 437.8,126.4 434.4,127.5 432.3,128.7 431.7,130.1 432.8,131.5 435.8,132.9 440.8,134.3 447.5,135.4 455.8,136.3 465.1,136.8 474.7,137.0 484.2,136.7 492.6,136.0 499.6,135.0 504.8,133.8 508.0,132.4 509.2,131.0 508.6,129.6 506.4,128.2 502.9,127.0" fill="none" stroke="#A1A1AA" stroke-opacity="0.26" stroke-width="0.95"/>
+<polyline points="506.5,147.7 501.3,145.8 495.1,144.3 488.4,143.1 481.2,142.3 473.8,141.8 466.4,141.7 459.0,142.0 452.0,142.6 445.4,143.5 439.4,144.8 434.4,146.5 430.4,148.4 427.9,150.7 427.0,153.2 428.1,155.8 431.3,158.4 436.8,160.9 444.3,163.1 453.7,164.7 464.3,165.7 475.4,166.0 486.2,165.4 495.9,164.2 503.8,162.3 509.5,160.0 512.9,157.4 514.1,154.8 513.2,152.2 510.6,149.8 506.5,147.7" fill="none" stroke="#A1A1AA" stroke-opacity="0.26" stroke-width="0.95"/>
+<polyline points="503.6,168.6 498.9,166.2 493.3,164.3 487.0,162.8 480.4,161.7 473.5,161.1 466.6,161.0 459.8,161.3 453.3,162.0 447.2,163.3 441.7,164.9 437.1,167.1 433.6,169.6 431.4,172.4 430.7,175.5 431.8,178.8 434.9,182.0 439.9,185.1 446.9,187.7 455.3,189.8 464.9,191.0 474.9,191.3 484.6,190.6 493.3,189.1 500.5,186.8 505.8,184.0 509.0,180.8 510.2,177.5 509.6,174.3 507.3,171.3 503.6,168.6" fill="none" stroke="#A1A1AA" stroke-opacity="0.26" stroke-width="0.95"/>
+<polyline points="495.1,186.7 491.7,184.5 487.6,182.6 483.0,181.2 478.0,180.2 472.7,179.6 467.4,179.4 462.2,179.7 457.2,180.5 452.6,181.7 448.6,183.3 445.3,185.3 442.9,187.6 441.5,190.2 441.3,193.0 442.4,195.8 444.9,198.6 448.7,201.2 453.8,203.3 459.8,205.0 466.5,206.0 473.4,206.2 480.1,205.7 486.3,204.4 491.4,202.6 495.4,200.2 498.0,197.6 499.2,194.7 499.0,191.9 497.6,189.2 495.1,186.7" fill="none" stroke="#A1A1AA" stroke-opacity="0.26" stroke-width="0.95"/>
+<polyline points="480.6,102.2 487.0,105.5 492.7,110.3 497.5,116.3 501.4,123.2 504.1,131.0 505.9,139.2 506.5,147.7 506.1,156.2 504.7,164.5 502.4,172.5 499.1,179.9 495.1,186.7 490.4,192.6 485.1,197.5 479.3,201.3" fill="none" stroke="#A1A1AA" stroke-opacity="0.22" stroke-width="0.9"/>
+<polyline points="475.7,101.9 479.0,105.0 481.8,109.3 484.1,114.8 486.0,121.1 487.3,128.0 488.1,135.4 488.4,143.1 488.2,151.0 487.5,158.9 486.4,166.6 484.9,174.1 483.0,181.2 480.7,187.8 478.0,193.7 475.0,198.8" fill="none" stroke="#A1A1AA" stroke-opacity="0.22" stroke-width="0.9"/>
+<polyline points="468.9,101.9 468.2,104.8 467.6,109.0 467.2,114.3 466.8,120.4 466.6,127.1 466.4,134.3 466.4,141.7 466.4,149.4 466.5,157.1 466.7,164.8 467.0,172.2 467.4,179.4 467.9,186.2 468.4,192.5 469.0,198.0" fill="none" stroke="#A1A1AA" stroke-opacity="0.22" stroke-width="0.9"/>
+<polyline points="462.5,102.0 458.0,105.0 454.2,109.4 451.1,114.9 448.6,121.3 446.9,128.3 445.8,135.8 445.4,143.5 445.6,151.5 446.5,159.4 448.0,167.1 450.0,174.6 452.6,181.7 455.8,188.2 459.3,194.0 463.3,199.0" fill="none" stroke="#A1A1AA" stroke-opacity="0.22" stroke-width="0.9"/>
+<polyline points="458.6,102.2 451.7,105.6 445.5,110.4 440.3,116.5 436.1,123.6 433.0,131.5 431.1,139.8 430.4,148.4 430.9,157.1 432.4,165.5 435.0,173.5 438.5,180.9 442.9,187.6 448.0,193.3 453.8,198.1 460.0,201.6" fill="none" stroke="#A1A1AA" stroke-opacity="0.22" stroke-width="0.9"/>
+<polyline points="470.0,89.3 463.9,87.9 457.6,88.0 451.2,89.9 445.3,93.7 440.1,99.3 435.9,106.0 432.4,113.2 429.5,120.6 426.9,127.8 424.4,134.9 421.8,142.0 419.5,149.5 417.6,157.3 416.7,165.3" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<polyline points="470.0,89.3 465.4,87.8 460.5,87.9 455.5,89.8 450.8,93.8 446.6,99.6 443.0,106.8 440.1,114.6 437.6,122.6 435.4,130.5 433.2,138.3 431.0,146.2 428.9,154.6 427.2,163.3 426.4,172.3" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<polyline points="470.0,89.3 467.6,87.8 465.1,87.8 462.4,89.7 459.8,93.8 457.5,99.9 455.5,107.3 453.9,115.6 452.5,124.1 451.2,132.5 449.9,140.9 448.7,149.6 447.4,158.6 446.5,168.2 446.0,177.8" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<polyline points="470.0,89.3 470.2,87.8 470.4,87.8 470.7,89.7 470.9,93.8 471.1,100.0 471.3,107.6 471.4,116.0 471.6,124.7 471.7,133.4 471.8,142.0 471.9,151.0 472.0,160.3 472.1,170.2 472.2,180.2" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<polyline points="470.0,89.3 472.8,87.8 475.8,87.8 478.9,89.7 481.9,93.8 484.6,99.9 486.9,107.4 488.8,115.7 490.5,124.2 492.0,132.7 493.5,141.2 495.0,149.9 496.4,159.1 497.6,168.7 498.1,178.4" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<polyline points="470.0,89.3 474.9,87.8 480.1,87.8 485.5,89.8 490.6,93.8 495.1,99.7 499.0,106.9 502.1,114.8 504.8,122.8 507.2,130.8 509.6,138.7 512.0,146.8 514.3,155.3 516.1,164.2 517.0,173.2" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<polyline points="470.0,89.3 476.2,87.9 482.8,87.9 489.4,89.9 495.5,93.7 500.9,99.3 505.4,106.1 509.0,113.5 512.1,120.9 514.8,128.2 517.5,135.4 520.1,142.7 522.6,150.2 524.6,158.2 525.5,166.4" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<polyline points="470.0,89.3 476.7,87.9 483.5,88.1 490.2,90.0 496.3,93.7 501.6,99.0 505.9,105.3 509.3,112.1 512.2,118.9 514.7,125.5 517.1,132.0 519.6,138.4 521.8,145.1 523.6,152.2 524.4,159.5" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<polyline points="470.0,89.3 476.1,88.0 482.3,88.2 488.1,90.1 493.4,93.7 497.8,98.7 501.4,104.6 504.2,110.8 506.5,117.1 508.5,123.1 510.4,129.0 512.3,134.8 514.1,140.8 515.5,147.1 516.1,153.7" fill="none" stroke="#FF1E38" stroke-opacity="0.88" stroke-width="1.45"/>
+<line x1="470.0" y1="156.0" x2="523.7" y2="150.0" stroke="#FF1E38" stroke-width="1.3"/>
+<line x1="470.0" y1="156.0" x2="470.0" y2="84.5" stroke="#F4F4F5" stroke-width="1.2"/>
+<line x1="470.0" y1="156.0" x2="505.2" y2="180.0" stroke="#FF4D6D" stroke-width="1.2"/>
+<text x="380" y="238" fill="#FF4D6D" font-size="8.5" font-weight="700" class="mono">ONE-EURO · 60 FPS</text>
 
   <!-- Bottom Divider & Stack Pills -->
-  <line x1="24" y1="258" x2="566" y2="258" stroke="#1E293B" stroke-width="1"/>
-  <rect x="24" y="270" width="74" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="61.0" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Three.js</text><rect x="106" y="270" width="60" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="136.0" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Python</text><rect x="174" y="270" width="67" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="207.5" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">FastAPI</text><rect x="249" y="270" width="81" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="289.5" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">MediaPipe</text><rect x="338" y="270" width="58" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="367.0" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">WebGL</text>
-  <text x="566" y="286" text-anchor="end" fill="#38BDF8" font-size="11" font-weight="700" class="mono">OPEN REPO ↗</text>
+  <line x1="24" y1="258" x2="566" y2="258" stroke="#24191C" stroke-width="1"/>
+  <rect x="24" y="270" width="74" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="61.0" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">Three.js</text><rect x="106" y="270" width="60" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="136.0" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">Python</text><rect x="174" y="270" width="67" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="207.5" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">FastAPI</text><rect x="249" y="270" width="81" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="289.5" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">MediaPipe</text><rect x="338" y="270" width="58" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="367.0" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">WebGL</text>
+  <text x="566" y="286" text-anchor="end" fill="#FF4D6D" font-size="11" font-weight="700" class="mono">OPEN REPO ↗</text>
 </svg>

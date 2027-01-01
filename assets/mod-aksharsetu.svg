@@ -1,93 +1,89 @@
 <svg width="590" height="316" viewBox="0 0 590 316" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="mBg_MOD-03" x1="0" y1="0" x2="590" y2="316" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B12"/>
-      <stop offset="60%" stop-color="#0B111D"/>
-      <stop offset="100%" stop-color="#06090F"/>
+      <stop offset="0%" stop-color="#060507"/>
+      <stop offset="60%" stop-color="#0C070A"/>
+      <stop offset="100%" stop-color="#050406"/>
     </linearGradient>
     <radialGradient id="mGlow_MOD-03" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 148) scale(165 145)">
-      <stop offset="0%" stop-color="#FF7A3D" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#FF7A3D" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF1E38" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FF1E38" stop-opacity="0"/>
     </radialGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", "JetBrains Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
       @keyframes pulseLed {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
-      }
-      @keyframes sweepSpin {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
+        50% { opacity: 0.3; }
       }
       @keyframes dashFlow {
         to { stroke-dashoffset: -48; }
       }
       @keyframes scanVert {
-        0%, 100% { transform: translateY(0px); opacity: 0.75; }
-        50% { transform: translateY(78px); opacity: 0.95; }
+        0%, 100% { transform: translateY(0px); opacity: 0.72; }
+        50% { transform: translateY(74px); opacity: 0.96; }
       }
       @keyframes floatSlow {
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-4px); }
       }
-      .led { animation: pulseLed 2.4s ease-in-out infinite; }
-      .bus-flow { stroke-dasharray: 5 7; animation: dashFlow 2.6s linear infinite; }
-      .scan-bar { animation: scanVert 4.8s ease-in-out infinite; }
+      .led { animation: pulseLed 2.2s ease-in-out infinite; }
+      .bus-flow { stroke-dasharray: 5 7; animation: dashFlow 2.5s linear infinite; }
+      .scan-bar { animation: scanVert 4.6s ease-in-out infinite; }
       .float-3d { animation: floatSlow 5.2s ease-in-out infinite; }
 </style>
   </defs>
 
-  <path d="M 17.5 1.5 L 572.5 1.5 L 588.5 17.5 L 588.5 298.5 L 572.5 314.5 L 17.5 314.5 L 1.5 298.5 L 1.5 17.5 Z" fill="url(#mBg_MOD-03)" stroke="#1E293B" stroke-width="1.4"/>
+  <path d="M 17.5 1.5 L 572.5 1.5 L 588.5 17.5 L 588.5 298.5 L 572.5 314.5 L 17.5 314.5 L 1.5 298.5 L 1.5 17.5 Z" fill="url(#mBg_MOD-03)" stroke="#24191C" stroke-width="1.4"/>
   <path d="M 17.5 1.5 L 572.5 1.5 L 588.5 17.5 L 588.5 298.5 L 572.5 314.5 L 17.5 314.5 L 1.5 298.5 L 1.5 17.5 Z" fill="url(#mGlow_MOD-03)"/>
-  <path d="M 22 2 L 240 2" stroke="#FF7A3D" stroke-width="2.4"/>
+  <path d="M 22 2 L 240 2" stroke="#FF1E38" stroke-width="2.4"/>
 
   <!-- Top Telemetry Header -->
-  <text x="24" y="30" fill="#FF7A3D" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">[MOD-03] // DISTRIBUTED WEB &amp; 3D</text>
-  <rect x="448" y="14" width="122" height="24" rx="6" fill="#FF7A3D" fill-opacity="0.11" stroke="#FF7A3D" stroke-opacity="0.38"/>
-  <text x="509" y="30" text-anchor="middle" fill="#FF7A3D" font-size="10" font-weight="700" class="mono">★ 4 · ⑂ 1</text>
+  <text x="24" y="30" fill="#FF1E38" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">[MOD-03] // DISTRIBUTED WEB &amp; 3D</text>
+  <rect x="448" y="14" width="122" height="24" rx="6" fill="#FF1E38" fill-opacity="0.12" stroke="#FF1E38" stroke-opacity="0.42"/>
+  <text x="509" y="30" text-anchor="middle" fill="#FF4D6D" font-size="10" font-weight="700" class="mono">★ 4 · ⑂ 1</text>
 
   <!-- Title & Concise Non-Slop Technical Description -->
-  <text x="24" y="76" fill="#F8FAFC" font-size="26" font-weight="800" letter-spacing="-0.6" class="sans">AksharSetu</text>
-  <text x="24" y="103" fill="#94A3B8" font-size="12.2" class="sans">Book resale, 1-for-1 swaps, NGO donations, and a 70,000+</text>
-  <text x="24" y="122" fill="#94A3B8" font-size="12.2" class="sans">public-domain reader built on Next.js 16 and R3F.</text>
+  <text x="24" y="76" fill="#FFFFFF" font-size="26" font-weight="800" letter-spacing="-0.6" class="sans">AksharSetu</text>
+  <text x="24" y="103" fill="#A1A1AA" font-size="12.2" class="sans">Book resale, 1-for-1 swaps, NGO donations, and a 70,000+</text>
+  <text x="24" y="122" fill="#A1A1AA" font-size="12.2" class="sans">public-domain reader built on Next.js 16 and R3F.</text>
 
   <!-- Precision Hardware Spec Rows -->
-  <rect x="24" y="152" width="334" height="23" rx="5" fill="#0A101B" stroke="#1E293B" stroke-opacity="0.85"/><text x="33" y="167" fill="#FF7A3D" font-size="9.5" font-weight="700" class="mono">DATA</text><text x="112" y="167" fill="#CBD5E1" font-size="9.8" class="mono">Prisma + Postgres pooling + Redis/L1 SSR</text><rect x="24" y="180" width="334" height="23" rx="5" fill="#0A101B" stroke="#1E293B" stroke-opacity="0.85"/><text x="33" y="195" fill="#FF7A3D" font-size="9.5" font-weight="700" class="mono">SCANNER</text><text x="112" y="195" fill="#CBD5E1" font-size="9.8" class="mono">ZXing-C++ WASM ISBN camera barcode scan</text><rect x="24" y="208" width="334" height="23" rx="5" fill="#0A101B" stroke="#1E293B" stroke-opacity="0.85"/><text x="33" y="223" fill="#FF7A3D" font-size="9.5" font-weight="700" class="mono">REALTIME</text><text x="112" y="223" fill="#CBD5E1" font-size="9.8" class="mono">Pusher live chat, offers &amp; shipment state</text>
+  <rect x="24" y="152" width="334" height="23" rx="5" fill="#0A080A" stroke="#24191C" stroke-opacity="0.95"/><text x="33" y="167" fill="#FF1E38" font-size="9.5" font-weight="700" class="mono">DATA</text><text x="112" y="167" fill="#D4D4D8" font-size="9.8" class="mono">Prisma + Postgres pooling + Redis/L1 SSR</text><rect x="24" y="180" width="334" height="23" rx="5" fill="#0A080A" stroke="#24191C" stroke-opacity="0.95"/><text x="33" y="195" fill="#FF1E38" font-size="9.5" font-weight="700" class="mono">SCANNER</text><text x="112" y="195" fill="#D4D4D8" font-size="9.8" class="mono">ZXing-C++ WASM ISBN camera barcode scan</text><rect x="24" y="208" width="334" height="23" rx="5" fill="#0A080A" stroke="#24191C" stroke-opacity="0.95"/><text x="33" y="223" fill="#FF1E38" font-size="9.5" font-weight="700" class="mono">REALTIME</text><text x="112" y="223" fill="#D4D4D8" font-size="9.8" class="mono">Pusher live chat, offers &amp; shipment state</text>
 
   <!-- Right 3D Isometric Spatial Viewport -->
-  <path d="M 380.0 52.0 L 560.0 52.0 L 572.0 64.0 L 572.0 238.0 L 560.0 250.0 L 380.0 250.0 L 368.0 238.0 L 368.0 64.0 Z" fill="#05080E" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.1"/>
-  <text x="380" y="70" fill="#64748B" font-size="8.5" class="mono">3D NODE TOPOLOGY</text>
-<polygon points="383.40,188.82 468.00,233.00 468.00,229.00 383.40,184.82" fill="#080D17" stroke="#1E293B" stroke-opacity="0.90" stroke-width="0.7"/>
-<polygon points="552.60,188.82 468.00,233.00 468.00,229.00 552.60,184.82" fill="#060A12" stroke="#1E293B" stroke-opacity="0.90" stroke-width="0.7"/>
-<polygon points="468.00,140.64 552.60,184.82 468.00,229.00 383.40,184.82" fill="#0D1524" stroke="#1E293B" stroke-opacity="0.90" stroke-width="0.7"/>
-<polygon points="444.60,160.38 468.00,172.60 468.00,146.60 444.60,134.38" fill="#0284C7" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<polygon points="491.40,160.38 468.00,172.60 468.00,146.60 491.40,134.38" fill="#0369A1" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<polygon points="468.00,122.16 491.40,134.38 468.00,146.60 444.60,134.38" fill="#38BDF8" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<line x1="468.0" y1="134.4" x2="450.0" y2="120.4" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="0.9"/>
-<text x="450.0" y="117.4" text-anchor="middle" fill="#38BDF8" font-size="8" font-weight="700" class="mono">R3F</text>
-<polygon points="489.60,183.88 513.00,196.10 513.00,176.10 489.60,163.88" fill="#059669" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<polygon points="536.40,183.88 513.00,196.10 513.00,176.10 536.40,163.88" fill="#047857" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<polygon points="513.00,151.66 536.40,163.88 513.00,176.10 489.60,163.88" fill="#00F5A0" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<line x1="513.0" y1="163.9" x2="539.0" y2="151.9" stroke="#00F5A0" stroke-opacity="0.7" stroke-width="0.9"/>
-<text x="539.0" y="148.9" text-anchor="middle" fill="#00F5A0" font-size="8" font-weight="700" class="mono">WASM</text>
-<polygon points="399.60,183.88 423.00,196.10 423.00,174.10 399.60,161.88" fill="#D97706" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<polygon points="446.40,183.88 423.00,196.10 423.00,174.10 446.40,161.88" fill="#B45309" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<polygon points="423.00,149.66 446.40,161.88 423.00,174.10 399.60,161.88" fill="#F59E0B" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<line x1="423.0" y1="161.9" x2="395.0" y2="153.9" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="0.9"/>
-<text x="395.0" y="150.9" text-anchor="middle" fill="#F59E0B" font-size="8" font-weight="700" class="mono">REDIS</text>
-<polygon points="444.60,207.38 468.00,219.60 468.00,187.60 444.60,175.38" fill="#EA580C" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<polygon points="491.40,207.38 468.00,219.60 468.00,187.60 491.40,175.38" fill="#C2410C" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<polygon points="468.00,163.16 491.40,175.38 468.00,187.60 444.60,175.38" fill="#FF7A3D" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.7"/>
-<line x1="468.0" y1="175.4" x2="506.0" y2="193.4" stroke="#FF7A3D" stroke-opacity="0.7" stroke-width="0.9"/>
-<text x="506.0" y="190.4" text-anchor="middle" fill="#FF7A3D" font-size="8" font-weight="700" class="mono">PGSQL</text>
-<line x1="468.0" y1="152.4" x2="423.0" y2="175.9" stroke="#FF7A3D" stroke-width="1.4" class="bus-flow"/>
-<line x1="468.0" y1="152.4" x2="513.0" y2="175.9" stroke="#00F5A0" stroke-width="1.4" class="bus-flow"/>
-<line x1="423.0" y1="175.9" x2="468.0" y2="199.4" stroke="#38BDF8" stroke-width="1.4" class="bus-flow"/>
-<text x="380" y="238" fill="#FF7A3D" font-size="8.5" font-weight="700" class="mono">70K+ BOOKS · LIVE WS</text>
+  <path d="M 380.0 52.0 L 560.0 52.0 L 572.0 64.0 L 572.0 238.0 L 560.0 250.0 L 380.0 250.0 L 368.0 238.0 L 368.0 64.0 Z" fill="#040406" fill-opacity="0.92" stroke="#24191C" stroke-width="1.1"/>
+  <text x="380" y="70" fill="#71717A" font-size="8.5" class="mono">3D NODE TOPOLOGY</text>
+<polygon points="383.40,188.82 468.00,233.00 468.00,229.00 383.40,184.82" fill="#0B080A" stroke="#24191C" stroke-opacity="0.95" stroke-width="0.75"/>
+<polygon points="552.60,188.82 468.00,233.00 468.00,229.00 552.60,184.82" fill="#070507" stroke="#24191C" stroke-opacity="0.95" stroke-width="0.75"/>
+<polygon points="468.00,140.64 552.60,184.82 468.00,229.00 383.40,184.82" fill="#130D10" stroke="#24191C" stroke-opacity="0.95" stroke-width="0.75"/>
+<polygon points="444.60,160.38 468.00,172.60 468.00,146.60 444.60,134.38" fill="#A1A1AA" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<polygon points="491.40,160.38 468.00,172.60 468.00,146.60 491.40,134.38" fill="#71717A" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<polygon points="468.00,122.16 491.40,134.38 468.00,146.60 444.60,134.38" fill="#E4E4E7" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<line x1="468.0" y1="134.4" x2="450.0" y2="120.4" stroke="#F4F4F5" stroke-opacity="0.7" stroke-width="0.9"/>
+<text x="450.0" y="117.4" text-anchor="middle" fill="#F4F4F5" font-size="8" font-weight="700" class="mono">R3F</text>
+<polygon points="489.60,183.88 513.00,196.10 513.00,176.10 489.60,163.88" fill="#881337" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<polygon points="536.40,183.88 513.00,196.10 513.00,176.10 536.40,163.88" fill="#4C0519" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<polygon points="513.00,151.66 536.40,163.88 513.00,176.10 489.60,163.88" fill="#9F1239" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<line x1="513.0" y1="163.9" x2="539.0" y2="151.9" stroke="#FF4D6D" stroke-opacity="0.7" stroke-width="0.9"/>
+<text x="539.0" y="148.9" text-anchor="middle" fill="#FF4D6D" font-size="8" font-weight="700" class="mono">WASM</text>
+<polygon points="399.60,183.88 423.00,196.10 423.00,174.10 399.60,161.88" fill="#BE123C" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<polygon points="446.40,183.88 423.00,196.10 423.00,174.10 446.40,161.88" fill="#881337" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<polygon points="423.00,149.66 446.40,161.88 423.00,174.10 399.60,161.88" fill="#E11D48" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<line x1="423.0" y1="161.9" x2="395.0" y2="153.9" stroke="#FF4D6D" stroke-opacity="0.7" stroke-width="0.9"/>
+<text x="395.0" y="150.9" text-anchor="middle" fill="#FF4D6D" font-size="8" font-weight="700" class="mono">REDIS</text>
+<polygon points="444.60,207.38 468.00,219.60 468.00,187.60 444.60,175.38" fill="#DC2626" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<polygon points="491.40,207.38 468.00,219.60 468.00,187.60 491.40,175.38" fill="#991B1B" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<polygon points="468.00,163.16 491.40,175.38 468.00,187.60 444.60,175.38" fill="#FF1E38" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.75"/>
+<line x1="468.0" y1="175.4" x2="506.0" y2="193.4" stroke="#FF4D6D" stroke-opacity="0.7" stroke-width="0.9"/>
+<text x="506.0" y="190.4" text-anchor="middle" fill="#FF4D6D" font-size="8" font-weight="700" class="mono">PGSQL</text>
+<line x1="468.0" y1="152.4" x2="423.0" y2="175.9" stroke="#FF1E38" stroke-width="1.4" class="bus-flow"/>
+<line x1="468.0" y1="152.4" x2="513.0" y2="175.9" stroke="#FF4D6D" stroke-width="1.4" class="bus-flow"/>
+<line x1="423.0" y1="175.9" x2="468.0" y2="199.4" stroke="#F4F4F5" stroke-width="1.4" class="bus-flow"/>
+<text x="380" y="238" fill="#FF1E38" font-size="8.5" font-weight="700" class="mono">70K+ BOOKS · LIVE WS</text>
 
   <!-- Bottom Divider & Stack Pills -->
-  <line x1="24" y1="258" x2="566" y2="258" stroke="#1E293B" stroke-width="1"/>
-  <rect x="24" y="270" width="88" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="68.0" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Next.js 16</text><rect x="120" y="270" width="74" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="157.0" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">React 19</text><rect x="202" y="270" width="58" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="231.0" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">R3F</text><rect x="268" y="270" width="60" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="298.0" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Prisma</text><rect x="336" y="270" width="74" height="24" rx="6" fill="#0D1422" stroke="#1E293B"/><text x="373.0" y="286" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Postgres</text>
-  <text x="566" y="286" text-anchor="end" fill="#FF7A3D" font-size="11" font-weight="700" class="mono">OPEN REPO ↗</text>
+  <line x1="24" y1="258" x2="566" y2="258" stroke="#24191C" stroke-width="1"/>
+  <rect x="24" y="270" width="88" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="68.0" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">Next.js 16</text><rect x="120" y="270" width="74" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="157.0" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">React 19</text><rect x="202" y="270" width="58" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="231.0" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">R3F</text><rect x="268" y="270" width="60" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="298.0" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">Prisma</text><rect x="336" y="270" width="74" height="24" rx="6" fill="#0E0A0D" stroke="#24191C"/><text x="373.0" y="286" text-anchor="middle" fill="#D4D4D8" font-size="10" font-weight="600" class="mono">Postgres</text>
+  <text x="566" y="286" text-anchor="end" fill="#FF1E38" font-size="11" font-weight="700" class="mono">OPEN REPO ↗</text>
 </svg>
